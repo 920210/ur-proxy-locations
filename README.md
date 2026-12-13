@@ -8,7 +8,13 @@ UR（bringyour）网络的**国家/地区线路清单**，由 GitHub Actions 定
 https://raw.githubusercontent.com/920210/ur-proxy-locations/main/locations.json
 ```
 
-raw 走 CDN，客户端高频拉会被缓存命中，不必自己限频。
+国内访问 raw 偶尔被 DNS 污染，推荐用 jsDelivr 镜像（CDN，通常更快更稳）：
+
+```
+https://cdn.jsdelivr.net/gh/920210/ur-proxy-locations@main/locations.json
+```
+
+两个地址内容相同；raw 走 CDN、jsDelivr 走它自己的节点，客户端高频拉都会被缓存命中，不必自己限频。
 
 ## 数据结构
 
